@@ -1,0 +1,14 @@
+{% extends "base.html" %}
+
+{% block content %}
+
+<h1>Smart Waste Management System</h1>
+
+<div class="card">
+    <a href="{{ url_for('predict_page') }}" class="btn">🔮 Predict Bin Level</a><br>
+    <a href="{{ url_for('complaint') }}" class="btn">📝 Register Complaint</a><br>
+    <a href="{{ url_for('citizen') }}" class="btn">👤 Citizen Dashboard</a><br>
+    <a href="{{ url_for('admin') }}" class="btn">👨‍💼 Admin Dashboard</a>
+</div>
+
+{% endblock %}

@@ -1,0 +1,38 @@
+{% extends "base.html" %}
+
+{% block content %}
+
+<h1>Admin Dashboard</h1>
+
+<div class="card">
+    <table>
+        <tr>
+            <th>ID</th> <!-- optional, helpful for reference -->
+            <th>Location</th>
+            <th>Level</th>
+            <th>Status</th>
+            <th>Updated</th>
+        </tr>
+
+        {% for bin in bins %}
+        <tr>
+            <td>{{ bin[0] }}</td> <!-- ID of the bin -->
+            <td>{{ bin[1] }}</td> <!-- dynamic location -->
+            <td>{{ bin[2] }}</td>
+            <td>{{ bin[3] }}</td>
+            <td>{{ bin[4] }}</td>
+        </tr>
+        {% endfor %}
+    </table>
+
+    <br>
+    <a href="{{ url_for('generate_route') }}" class="btn">
+        Generate Route
+    </a>
+
+    {% if route %}
+        <p><strong>Optimized Route:</strong> {{ route }}</p>
+    {% endif %}
+</div>
+
+{% endblock %}

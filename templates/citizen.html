@@ -1,0 +1,14 @@
+{% extends "base.html" %}
+
+{% block content %}
+
+<h1>Citizen Dashboard</h1>
+
+<div class="card">
+    <p>Welcome to Citizen Panel</p>
+    <a href="{{ url_for('complaint') }}" class="btn">
+        Register Complaint
+    </a>
+</div>
+
+{% endblock %}
